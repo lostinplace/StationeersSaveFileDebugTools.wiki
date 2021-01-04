@@ -1,4 +1,3 @@
-# generate_start_condition
 
 ## What is this? 
 
