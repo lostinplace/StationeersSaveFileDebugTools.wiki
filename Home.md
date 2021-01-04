@@ -1,3 +1,4 @@
-Right now there's only one entry:
+There are two tools
 
 [restore_atmo](restore_atmo)
+[generate_start_condition](generate_start_condition)
